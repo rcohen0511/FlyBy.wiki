@@ -4,7 +4,8 @@ Welcome to the FlyBy wiki!
 
 We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. 
 
-Interview Questions:
+**Interview Questions:**
+
 How often do you take pictures?
 A.Once a week
 B.If Im doing something interesting
@@ -52,18 +53,19 @@ D.Playback feature to see the photos/videos you just took
 Interview Results: We interviewed 4 people who varied in picture taking preferences, and level of drone interest.  One thing they all had in common is that they have been in a situation where they would have liked to take a picture of themselves but decided not to because they were uncomfortable to ask a stranger, or because they didn’t want to take a selfie.  Another thing they all share is that if they had a drone they would consider using a mobile app in conjunction with the drone to take those pictures.
 (Proof of interview is inside the Power Point slides)
 
-Video Pitch:
+**Video Pitch:**
+in github
 
 Research (Power Point):
 https://drive.google.com/file/d/1HjoYXaf5RAnM37gX3D7FB9alVS2vFBhE/view?ts=5a1f4103
 
-Persona Template:
+**Persona Template:**
 located in github
 
-Prototype:
+**Prototype:**
 also in github
 
-Final Presentation Draft:
+**Final Presentation Draft:**
 https://docs.google.com/presentation/d/1aL-duVEGVEI-Uyc_VOaXlkn1Wy199ft0E6vbPgvs1hA/edit#slide=id.p3
 
 
