@@ -4,6 +4,13 @@ Welcome to the FlyBy wiki!
 
 **FlyBy -** We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. 
 
+
+**Interview Results: **
+
+We interviewed 4 people who varied in picture taking preferences, and level of drone interest.  One thing they all had in common is that they have been in a situation where they would have liked to take a picture of themselves but decided not to because they were uncomfortable to ask a stranger, or because they didn’t want to take a selfie.  Another thing they all share is that if they had a drone they would consider using a mobile app in conjunction with the drone to take those pictures.
+(Proof of interview is inside the Power Point slides)
+
+
 **Interview Questions:**
 
 How often do you take pictures?
@@ -50,8 +57,7 @@ B.If the app could record a preset course for the drone to fly and take a scene 
 C.Photoshopped features like AR, to add characters or other things onto the recording
 D.Playback feature to see the photos/videos you just took
 
-Interview Results: We interviewed 4 people who varied in picture taking preferences, and level of drone interest.  One thing they all had in common is that they have been in a situation where they would have liked to take a picture of themselves but decided not to because they were uncomfortable to ask a stranger, or because they didn’t want to take a selfie.  Another thing they all share is that if they had a drone they would consider using a mobile app in conjunction with the drone to take those pictures.
-(Proof of interview is inside the Power Point slides)
+
 
 **Video Pitch:**
 in github
