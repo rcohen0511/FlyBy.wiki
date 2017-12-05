@@ -11,10 +11,10 @@
 <nav>
   <ul>
     <li><a href="#idea">Idea</a></li>
-    <li><a href="#interview">Interview</a></li>
-    <li><a href="#pitch">Pitch</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#persona">Persona</a></li>
+    <li><a href="#interview">Interview Results</a></li>
+    <li><a href="#pitch">Video Pitch</a></li>
+    <li><a href="#research">Market Research</a></li>
+    <li><a href="#persona">Persona Template</a></li>
     <li><a href="#prototype">Prototype</a></li>
     <li><a href="#presentation">Final Presentation</a></li>
   </ul>
