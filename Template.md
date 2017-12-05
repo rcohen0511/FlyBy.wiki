@@ -76,23 +76,23 @@ D.Playback feature to see the photos/videos you just took </p>
 
 <div id="pitch">
   <h1>Pitch</h1>
-<p>We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. </p>
+<a href="https://rcohen0511.github.io/Video_pitch.mp4">Click me!
 </div>
 
 <div id="research">
   <h1>Research</h1>
-<p>We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. </p>
+<a href="https://docs.google.com/presentation/d/1Mpv3zmnTRP_S-HZiXpFQJjridQgxM9JenKssqGUwN5Q/edit?usp=sharing">Research
 </div>
 
 
 <div id="persona">
   <h1>Persona</h1>
-<p>We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. </p>
+<img src="https://rcohen0511.github.io/personaTemplate.jpg" width="1000" height="550">
 </div>
 
 <div id="prototype">
   <h1>Prototype</h1>
-<p>We would like to create an application that utilizes drone technology to help people create interesting photos and video recordings that was otherwise difficult to do using cumbersome tools like selfie sticks and tripods.  Currently drones are used for this but typically require a pilot to control the drone, and potentially even a second pilot to control the camera.  Our application will utilize a mobile device to trigger some preset behaviours that will both fly the drone and pivot the camera to capture preset desired footage. </p>
+<img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
 </div>
 
 </body>
