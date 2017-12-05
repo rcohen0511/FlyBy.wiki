@@ -63,7 +63,7 @@ D.Playback feature to see the photos/videos you just took
 in github
 
 Research (Power Point):
-https://drive.google.com/file/d/1HjoYXaf5RAnM37gX3D7FB9alVS2vFBhE/view?ts=5a1f4103
+<a href="https://drive.google.com/file/d/1HjoYXaf5RAnM37gX3D7FB9alVS2vFBhE/view?ts=5a1f4103">Research
 
 **Persona Template:**
 <img src="https://rcohen0511.github.io/personaTemplate.jpg" width="1000" height="550">
