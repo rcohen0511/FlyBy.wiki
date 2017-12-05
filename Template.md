@@ -28,7 +28,7 @@
 
 <div id="interview">
   <h1>Interview</h1>
-<p>How often do you take pictures?
+How often do you take pictures?
 A.Once a week
 B.If Im doing something interesting
 C.Once or twice a week
@@ -70,7 +70,7 @@ Which features would like to see added to this app idea?
 A.If the app could add filters to make you/picture look better
 B.If the app could record a preset course for the drone to fly and take a scene (film)
 C.Photoshopped features like AR, to add characters or other things onto the recording
-D.Playback feature to see the photos/videos you just took </p>
+D.Playback feature to see the photos/videos you just took 
 </div>
 
 
