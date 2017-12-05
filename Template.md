@@ -29,6 +29,7 @@
 <div id="interview">
   <h1>Interview</h1>
 How often do you take pictures?
+
 A.Once a week
 B.If Im doing something interesting
 C.Once or twice a week
