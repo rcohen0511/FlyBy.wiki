@@ -97,7 +97,7 @@ D.Playback feature to see the photos/videos you just took </p>
 
 
 <div id="presentation">
-  <h1>Final Presentation</h1>
+  <h1>Presentation</h1>
 <img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
 </div>
 
