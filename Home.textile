@@ -71,7 +71,10 @@ Research (Power Point):
 **Prototype:**
 <img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
 
+<video width="320" height="240" controls>
+  <source src="https://rcohen0511.github.io/prototype.mp4" type="video/mp4">
+</video>
+
 **Final Presentation Draft:**
 <a href="https://docs.google.com/presentation/d/1aL-duVEGVEI-Uyc_VOaXlkn1Wy199ft0E6vbPgvs1hA/edit#slide=id.p3">Final Presentation
-
 
