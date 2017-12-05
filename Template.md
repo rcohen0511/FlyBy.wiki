@@ -7,7 +7,6 @@
 <header>
    <h1>FlyBy</h1>
 </header>
-
   
 <nav>
   <ul>
@@ -17,6 +16,7 @@
     <li><a href="#research">Research</a></li>
     <li><a href="#persona">Persona</a></li>
     <li><a href="#prototype">Prototype</a></li>
+    <li><a href="#presentation">Final Presentation</a></li>
   </ul>
 </nav>
 
@@ -92,6 +92,12 @@ D.Playback feature to see the photos/videos you just took </p>
 
 <div id="prototype">
   <h1>Prototype</h1>
+<img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
+</div>
+
+
+<div id="presentation">
+  <h1>Final Presentation</h1>
 <img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
 </div>
 
