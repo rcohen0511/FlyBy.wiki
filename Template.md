@@ -92,13 +92,16 @@ D.Playback feature to see the photos/videos you just took </p>
 
 <div id="prototype">
   <h1>Prototype</h1>
+<br>
 <img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
+<h3>Video Demo</h3>
+<a href="https://rcohen0511.github.io/prototype.mp4">Video Prototype
 </div>
 
 
 <div id="presentation">
   <h1>Presentation</h1>
-<img src="https://rcohen0511.github.io/prototype_1024.jpg" width="500" height="650">
+<a href="https://docs.google.com/presentation/d/1aL-duVEGVEI-Uyc_VOaXlkn1Wy199ft0E6vbPgvs1hA/edit#slide=id.p3">Final Presentation
 </div>
 
 </body>
