@@ -30,48 +30,48 @@
   <h1>Interview</h1>
 How often do you take pictures?
 
-<li>A.Once a week</li>
-<li>B.If Im doing something interesting</li>
-<li>C.Once or twice a week</li>
-<li>D.Weekly basis</li>
+A.Once a week<br>
+B.If Im doing something interesting<br>
+C.Once or twice a week<br>
+D.Weekly basis<br>
 	
 Do you own a goPro?  
-A.No
-B.Yes
-C.No
-D.no
+A.No<br>
+B.Yes<br>
+C.No<br>
+D.no<br>
 
 Do you own a drone?  If not would you consider purchasing a drone in the future?
-A.Yes
-B.Yes
-C.No, yes
-D.No, no (Does not see a need to purchase one)
+A.Yes<br>
+B.Yes<br>
+C.No, yes<br>
+D.No, no (Does not see a need to purchase one)<br>
 
 
 Do you like creating videos to document your life/travels etc.?
-A.Yes
-B.Yes
-C.Not often but would like to
-D.Yes
+A.Yes<br>
+B.Yes<br>
+C.Not often but would like to<br>
+D.Yes<br>
 
 Do you ever desire to be in the picture you are taking but decide not to because you don’t think a selfie would look nice? Or maybe you don’t feel comfortable asking someone else to take a photo?  Or maybe you don't think a stranger will take a good shot anyway? Or maybe because you are doing an activity and it would be difficult to take a picture or video of you doing it?(please elaborate)
-A.Yes
-B.Yes
-C.Yes
-D.yes
-General consensus is that if they had a friend they would feel comfortable asking them but not a stranger and that selfies are not that good
+A.Yes<br>
+B.Yes<br>
+C.Yes<br>
+D.yes<br>
+General consensus is that if they had a friend they would feel comfortable asking them but not a stranger and that selfies are not that good<br>
 
 If interviewee is or would be a drone owner and has encountered situations similar to the ones detailed in Q5 would they consider using a mobile application with their drone to take those photos/videos?
-A.Yes, if the app has interesting features, like action shots or tracking
-B.Yes, if the app is not expensive
-C.Yes
-D.yes
+A.Yes, if the app has interesting features, like action shots or tracking<br>
+B.Yes, if the app is not expensive<br>
+C.Yes<br>
+D.yes<br>
 	
 Which features would like to see added to this app idea?
-A.If the app could add filters to make you/picture look better
-B.If the app could record a preset course for the drone to fly and take a scene (film)
-C.Photoshopped features like AR, to add characters or other things onto the recording
-D.Playback feature to see the photos/videos you just took 
+A.If the app could add filters to make you/picture look better<br>
+B.If the app could record a preset course for the drone to fly and take a scene (film)<br>
+C.Photoshopped features like AR, to add characters or other things onto the recording<br>
+D.Playback feature to see the photos/videos you just took <br>
 </div>
 
 
