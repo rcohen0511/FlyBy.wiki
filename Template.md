@@ -30,10 +30,10 @@
   <h1>Interview</h1>
 How often do you take pictures?
 
-A.Once a week
-B.If Im doing something interesting
-C.Once or twice a week
-D.Weekly basis
+<li>A.Once a week</li>
+<li>B.If Im doing something interesting</li>
+<li>C.Once or twice a week</li>
+<li>D.Weekly basis</li>
 	
 Do you own a goPro?  
 A.No
