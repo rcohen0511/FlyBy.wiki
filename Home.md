@@ -65,7 +65,7 @@ Research (Power Point):
 https://drive.google.com/file/d/1HjoYXaf5RAnM37gX3D7FB9alVS2vFBhE/view?ts=5a1f4103
 
 **Persona Template:**
-located in github
+![](https://rcohen0511.github.io/personatemplate.jpg)
 
 **Prototype:**
 ![](https://rcohen0511.github.io/prototype_1024.jpg)
