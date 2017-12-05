@@ -13,7 +13,7 @@
   
 <nav>
   <ul>
-    <li><a href="#">Idea</a></li>
+    <li><a href="#idea">Idea</a></li>
     <li><a href="#">Interview Results</a></li>
     <li><a href="#">Video Pitch</a></li>
     <li><a href="#">Market Research</a></li>
