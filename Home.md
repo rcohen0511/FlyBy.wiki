@@ -68,7 +68,7 @@ https://drive.google.com/file/d/1HjoYXaf5RAnM37gX3D7FB9alVS2vFBhE/view?ts=5a1f41
 located in github
 
 **Prototype:**
-also in github
+![](https://rcohen0511.github.io/prototype_1024.jpg)
 
 **Final Presentation Draft:**
 https://docs.google.com/presentation/d/1aL-duVEGVEI-Uyc_VOaXlkn1Wy199ft0E6vbPgvs1hA/edit#slide=id.p3
